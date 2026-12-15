@@ -9,9 +9,9 @@
   <br/>
 
   <!-- Social & Contact Links -->
-  <a href="https://www.pateltirth.tech/" target="_blank">
+  <!-- <a href="https://www.pateltirth.tech/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-E10600?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a>
+  </a> -->
   <a href="https://www.linkedin.com/in/tirth-patel06/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
@@ -30,7 +30,7 @@
 
 I’m **Tirth Patel**, an undergraduate engineering student at **Motilal Nehru National Institute of Technology (MNNIT) Allahabad**. I specialize in building **production-grade Full-Stack applications, distributed webhook pipelines, and LLM-powered automation systems**, while actively competing in algorithmic programming contests.
 
-> 🌐 **Portfolio:** Explore my projects, open-source work, and live coding telemetry at **[pateltirth.tech](https://www.pateltirth.tech/)**
+<!-- > 🌐 **Portfolio:** Explore my projects, open-source work, and live coding telemetry at **[pateltirth.tech](https://www.pateltirth.tech/)** -->
 
 <table>
   <tr>
