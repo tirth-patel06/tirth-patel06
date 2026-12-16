@@ -1,21 +1,21 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=TIRTH%20PATEL&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Architecting%20Scalable%20Web%20Systems%20%7C%20Competitive%20Programmer%20%7C%20AI%20Engineer&descAlign=50&descAlignY=53" alt="header" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=260&section=header&text=TIRTH%20PATEL&fontSize=76&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Full-Stack%20Developer%20%7C%20GenAI%20Engineer%20%7C%20Open-Source%20Maintainer&descAlign=50&descAlignY=53" alt="header" width="100%" />
 
   <!-- Dynamic Typing SVG -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=7AA2F7&center=true&vCenter=true&width=750&lines=B.Tech+Undergrad+at+MNNIT+Allahabad+%F0%9F%8E%93;Full-Stack+MERN+%26+Next.js+Architect+%E2%9A%A1;Open+Source+Project+Lead+%40+MedSync-AI+%F0%9F%8C%9F;Building+Agentic+AI+Pipelines+%26+Real-Time+Systems+%F0%9F%A4%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=7AA2F7&center=true&vCenter=true&width=750&lines=B.Tech+ECE+at+MNNIT+Allahabad+%F0%9F%8E%93;Full-Stack+React,+TypeScript+%26+PostgreSQL+Dev+%E2%9A%A1;Maintainer+%40+MedSync-AI+%26+Contributor+%40+CircuitVerse+%F0%9F%8C%9F;Building+GenAI+Pipelines+%26+Real-Time+Web+Systems+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
 
   <br/>
 
   <!-- Social & Contact Links -->
-  <!-- <a href="https://www.pateltirth.tech/" target="_blank">
+  <a href="https://www.pateltirth.tech/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-E10600?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
-  </a> -->
+  </a>
   <a href="https://www.linkedin.com/in/tirth-patel06/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:2024tirthpatel@gmail.com" target="_blank">
+  <a href="mailto:me@pateltirth.tech" target="_blank">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://instagram.com/tirth_patel.06" target="_blank">
@@ -24,42 +24,39 @@
   <img src="https://komarev.com/ghpvc/?username=tirth-patel06&style=for-the-badge&color=7aa2f7&label=PROFILE+VIEWS" alt="Profile Views" />
 </div>
 
-<br/>
-
 ## 🙋‍♂️ About Me
 
-I’m **Tirth Patel**, an undergraduate engineering student at **Motilal Nehru National Institute of Technology (MNNIT) Allahabad**. I specialize in building **production-grade Full-Stack applications, distributed webhook pipelines, and LLM-powered automation systems**, while actively competing in algorithmic programming contests.
+I’m **Tirth Patel**, an Electronics and Communication Engineering undergrad at **Motilal Nehru National Institute of Technology (MNNIT) Allahabad ('28)**. I build **production-ready Full-Stack web applications, distributed webhook pipelines, and GenAI-powered developer tools**, while actively contributing to open source and competing in C++ algorithmic contests.
 
-<!-- > 🌐 **Portfolio:** Explore my projects, open-source work, and live coding telemetry at **[pateltirth.tech](https://www.pateltirth.tech/)** -->
+> 🌐 **Portfolio:** Explore my projects, open-source work, and live coding telemetry at **[pateltirth.tech](https://www.pateltirth.tech/)**
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3>🚀 What I’m Building & Doing</h3>
       <ul>
-        <li><b>Open Source Maintainer:</b> Leading global contributor workflows for <a href="https://github.com/tirth-patel06/MedSync-AI"><b>MedSync-AI</b></a>.</li>
-        <li><b>Algorithmic Problem Solving:</b> Sharpening DSA, OOPS, and DBMS foundations across <b>Codeforces, CodeChef, and LeetCode</b>.</li>
-        <li><b>Mentorship:</b> Serving as an <b>SMP Mentor</b> at MNNIT Allahabad, guiding freshmen through academics and software engineering.</li>
+        <li><b>Open Source Maintainer & Contributor:</b> Leading <a href="https://github.com/tirth-patel06/MedSync-AI"><b>MedSync-AI</b></a> and contributing automated circuit layout tooling to <a href="https://github.com/CircuitVerse/cv-frontend-vue"><b>CircuitVerse</b></a>.</li>
+        <li><b>Full-Stack & GenAI Systems:</b> Shipping TypeScript, React/Next.js, Node.js, and PostgreSQL apps with practical LLM integrations.</li>
+        <li><b>Competitive Programming & Mentorship:</b> Grinding DSA in C++ across <b>Codeforces, LeetCode, and CodeChef</b>, and serving as an <b>SMP Mentor</b> at MNNIT Allahabad.</li>
       </ul>
     </td>
     <td width="50%" valign="top">
       <h3>🏆 Achievements & Milestones</h3>
       <ul>
-        <li>🥇 <b>First Runner-Up</b> — <b>INNODEV 2025</b> (Flagship Development Event), MNNIT Allahabad.</li>
-        <li>🥇 <b>First Runner-Up</b> — <b>Hacktivate 2025, BotRush 3.0</b> (Team Naive Bayes).</li>
-        <li>🎉 <b>Open Source Leader</b> — Successfully concluded <b>Social Winter of Code (SWOC)</b> as Project Admin for MedSync-AI.</li>
+        <li>🥈 <b>First Runner-Up</b> — <b>INNODEV 2025</b> (Flagship Development Event), MNNIT Allahabad.</li>
+        <li>🥈 <b>First Runner-Up</b> — <b>Hacktivate 2025, BotRush 3.0</b> (Team Naive Bayes).</li>
+        <li>🌟 <b>Open Source Leadership</b> — Scaled <b>MedSync-AI</b> to 36+ forks & 20+ contributors, mentoring 14 contributors during <b>Social Winter of Code (SWOC)</b>.</li>
       </ul>
     </td>
   </tr>
 </table>
 
----
 
-## 🌟 Open Source Highlight: MedSync-AI & SWOC
+## 🌟 Open Source Highlights: MedSync-AI & CircuitVerse
 
 <div align="center">
   <a href="https://github.com/tirth-patel06/MedSync-AI">
-    <img src="https://img.shields.io/badge/Open_Source-Project_Admin-ff69b4?style=for-the-badge&logo=github" alt="Open Source" />
+    <img src="https://img.shields.io/badge/MedSync--AI-Project_Admin-ff69b4?style=for-the-badge&logo=github" alt="MedSync-AI Admin" />
   </a>
   <a href="https://github.com/tirth-patel06/MedSync-AI/stargazers">
     <img src="https://img.shields.io/github/stars/tirth-patel06/MedSync-AI?style=for-the-badge&color=eab308&logo=github" alt="MedSync Stars" />
@@ -67,14 +64,16 @@ I’m **Tirth Patel**, an undergraduate engineering student at **Motilal Nehru N
   <a href="https://github.com/tirth-patel06/MedSync-AI/network/members">
     <img src="https://img.shields.io/github/forks/tirth-patel06/MedSync-AI?style=for-the-badge&color=3b82f6&logo=git" alt="MedSync Forks" />
   </a>
+  <a href="https://github.com/CircuitVerse/cv-frontend-vue">
+    <img src="https://img.shields.io/badge/CircuitVerse-Contributor-42B983?style=for-the-badge&logo=vuedotjs&logoColor=white" alt="CircuitVerse Contributor" />
+  </a>
 </div>
 
 <br/>
 
-> **Thank You to the Community! 🚀**
-> The **Social Winter of Code (SWOC)** season for **MedSync-AI** was a massive success. Alongside awesome open-source contributors, we scaled the project from a baseline concept into a resilient, multilingual, offline-capable healthcare platform—shipping Flesch-Kincaid readability analyzers, localized schemas, and real-time WebSocket engines to improve medication adherence globally.
+> **Building in the Open 🚀**
+> As Project Admin for **MedSync-AI** during **SWOC**, I worked alongside 20+ contributors to evolve it into an offline-capable, multilingual AI health companion—shipping readability analysis, automated drug interaction warnings, and real-time notifications. I also contribute to **CircuitVerse** (`cv-frontend-vue`), working on `elkjs`-powered circuit auto-layout and localization features.
 
----
 
 ## ✨ Featured Engineering Projects
 
@@ -133,67 +132,66 @@ I’m **Tirth Patel**, an undergraduate engineering student at **Motilal Nehru N
   </tr>
 </table>
 
----
 
 ## 💻 Tech Arsenal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,nextjs,react,tailwind,nodejs,express,fastapi,mongodb,git,github,postman,vercel&perline=8" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,nextjs,react,tailwind,nodejs,express,fastapi,postgres,mongodb,git,github,postman,vercel&perline=8" alt="Tech Stack Icons" />
 </div>
 
 <br/>
 
 <div align="center">
+  <p><b>🧠 Core Languages & Frameworks</b></p>
+  <p>
+    <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+    <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+    <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+    <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  </p>
 
-**🧠 Core Languages & Frameworks**  
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**🤖 AI / ML & Data Systems**  
-![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Groq API](https://img.shields.io/badge/Groq_LPU-F55036?style=for-the-badge&logo=lightning&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
-
+  <p><b>🤖 AI / ML & Data Systems</b></p>
+  <p>
+    <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Gemini API" />
+    <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain" />
+    <img src="https://img.shields.io/badge/Groq_LPU-F55036?style=for-the-badge&logo=lightning&logoColor=white" alt="Groq API" />
+    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+    <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-Learn" />
+    <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV" />
+    <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+    <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+    <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+  </p>
 </div>
 
----
 
 ## 📊 GitHub Analytics & Contribution Flow
 
 <div align="center">
-  <!-- Row 1: Overall Stats & Streak (Using reliable endpoints) -->
+  <!-- Row 1: Overall Stats & Streak -->
   <img height="180em" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tirth-patel06&theme=tokyonight" alt="GitHub Stats" />
   <img height="180em" src="https://streak-stats.demolab.com/?user=tirth-patel06&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <div align="center">
   <img height="168em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tirth-patel06&theme=tokyonight" alt="Top Languages" />
-  <!-- Row 2: Full-Width Contribution Activity Graph -->
   <img height="168em" src="https://github-readme-activity-graph.vercel.app/graph?username=tirth-patel06&theme=tokyo-night&hide_border=true&area=true&custom_title=Tirth's%20Contribution%20Telemetry" alt="Contribution Graph" />
 </div>
 
----
 
 ## 🏎️ Paddock Club (Fun Zone)
 
 <div align="center">
 
-### When I'm not shipping code… 🏁
+### Off-Season Survival Mode 🏁
 
-When I’m not pulling an all-nighter for a build or grinding through university midsems, I’m glued to **Formula 1**. Honestly, decoding Ferrari's pit-wall strategy is still harder than debugging race conditions in distributed webhooks. Ideal weekend? Zero pending assignments on Friday and lights out on Sunday!
+When I’m not pushing commits at 2 AM or surviving MNNIT midsems, I’m chronically online in **Formula 1** mode. Still trying to process how Kimi Antonelli casually won a World Championship while I’m out here fighting merge conflicts -- and as a **Red Bull** fan, I’m already locked in for the 2027 comeback arc after Max’s Abu Dhabi finale win. Currently surviving the winter break with zero race weekends and way too much caffeine.
 
 ```ascii
                         ______                                  
@@ -201,12 +199,7 @@ When I’m not pulling an all-nighter for a build or grinding through university
                       (   _    _ _\                             
                       =`-(_)--(_)-'                             
                                                                 
-   🏎️  Trading server latency for Purple Sector times!  🟪⏱️
+   🏎️  Pushing to prod on softs—zero pit stops!  🔴💨
+
 ```
-
-### 💬 "Code is like an F1 car. When the aero and engine mapping are tuned, it hits 340 km/h on the straights. When a single config is off, you're spinning into the gravel at Turn 1."
-
-<!-- <p align="center"> <img src="https://komarev.com/ghpvc/?username=tirth-patel06&label=Profile%20views&color=0e75b6&style=flat" alt="tirth-patel06" /> </p> -->
-<!-- <div align="center"> -->
-  <!-- <img src="https://komarev.com/ghpvc/?username=tirth-patel06&style=for-the-badge&color=blueviolet" alt="Profile Views" /> -->
-<!-- </div> -->
+💬 "My code runs on the same energy as a 2026 F1 car: 50% pure logic, 50% battery prayers, and a pit wall replying 'we are checking' when prod goes down."
